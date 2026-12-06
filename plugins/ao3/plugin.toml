@@ -22,3 +22,11 @@ sha256 = "cf07527b805a9b2afb0b2496484877e2936903ffbb51abd22233f53ca99923b6"
 size = 96998
 published = 2026-11-12T20:55:58Z
 yanked = false
+
+[[releases]]
+version = "1.0.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/ao3-v1.0.0/ao3.hammerplugin"
+sha256 = "047664f4cd16045b34158fe6e5b8d8e7a9fead0fbf3b676dc07609d4d8a7bfbc"
+size = 96998
+published = 2026-12-05T23:33:14Z
+yanked = false
