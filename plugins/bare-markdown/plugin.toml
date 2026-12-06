@@ -22,3 +22,11 @@ sha256 = "d3435197a9d71a938a12ee6a79336433e4e1409614439e79a1c58f4d386a21da"
 size = 136399
 published = 2026-11-12T21:53:22Z
 yanked = false
+
+[[releases]]
+version = "1.0.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/bare-markdown-v1.0.0/bare-markdown.hammerplugin"
+sha256 = "7eb93f8e1b5045a776728aa4e51b23ba3af1f108335ce7b45056b7cbb0b6527c"
+size = 136417
+published = 2026-12-05T23:33:08Z
+yanked = false
