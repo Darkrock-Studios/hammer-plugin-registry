@@ -22,3 +22,11 @@ sha256 = "fcd638589f4a204b016d72f3346aae1e1cb1c58737755232b897628859024e67"
 size = 174388
 published = 2026-11-12T20:56:11Z
 yanked = false
+
+[[releases]]
+version = "1.0.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/scifi-names-v1.0.0/scifi-names.hammerplugin"
+sha256 = "e5d990dbe6971895929042ad0812fdf160e64b4f99731fbcaf2cac5e2c009886"
+size = 174387
+published = 2026-12-05T23:34:45Z
+yanked = false
