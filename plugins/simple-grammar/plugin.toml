@@ -22,3 +22,11 @@ sha256 = "275f5fc98ed3730cbb4c1b17ac3f47800a28431b2a525035b5ec75b4d5fef87b"
 size = 56079
 published = 2026-11-12T20:55:32Z
 yanked = false
+
+[[releases]]
+version = "1.0.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/simple-grammar-v1.0.0/simple-grammar.hammerplugin"
+sha256 = "816cba86a8a5a08c8c80804490048c78ce64442c534acfdc69da781a4591c64b"
+size = 56078
+published = 2026-12-05T23:34:03Z
+yanked = false
