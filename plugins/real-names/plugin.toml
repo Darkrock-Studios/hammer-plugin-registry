@@ -22,3 +22,11 @@ sha256 = "ff88f2a6b554ae5f1f17dfae4b9927ea6405af352a48869d5983e27d83c66eea"
 size = 1750672
 published = 2026-11-12T20:56:03Z
 yanked = false
+
+[[releases]]
+version = "1.0.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/real-names-v1.0.0/real-names.hammerplugin"
+sha256 = "42837fbad8f1efbf10a47dbda7a3225ddd0d94dcca205b661196011c139f88a8"
+size = 2905096
+published = 2026-12-05T23:34:40Z
+yanked = false
