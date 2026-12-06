@@ -30,3 +30,11 @@ sha256 = "19d853c8f54d011cd19e560316dd81d00a0013f72ba2437f9867c83bb837cf8b"
 size = 103532
 published = 2026-11-13T00:07:36Z
 yanked = false
+
+[[releases]]
+version = "1.0.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/languagetool-v1.0.0/languagetool.hammerplugin"
+sha256 = "404843d81bac72e29b37fbe68d3895533e23a147871e2fe80715a3b1a65248ce"
+size = 105519
+published = 2026-12-06T03:53:18Z
+yanked = false
