@@ -22,3 +22,11 @@ sha256 = "b4d71e71972d8b4321025cb8c5134ff261b2941e43b54ca4932a1a8ab859d302"
 size = 89772
 published = 2026-11-14T04:24:10Z
 yanked = false
+
+[[releases]]
+version = "1.0.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/mcp-v1.0.0/mcp.hammerplugin"
+sha256 = "e444f10b5fda04261cd04d7366602715249a6baec626500b4e6bbfa7c7f46759"
+size = 174076
+published = 2026-12-05T23:33:45Z
+yanked = false
