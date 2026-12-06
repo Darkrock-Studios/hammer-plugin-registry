@@ -30,3 +30,11 @@ sha256 = "77236085fe582eb15bbfe263fdb9b31420941fd7098444863cc9cc186c44474a"
 size = 25790780
 published = 2026-11-13T00:09:02Z
 yanked = false
+
+[[releases]]
+version = "1.0.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/harper-grammar-v1.0.0/harper-grammar.hammerplugin"
+sha256 = "3db12d03d5505cfbca32fce23201f09cd80406cdbd8e4050b2d23b89d737d6a3"
+size = 2872782
+published = 2026-12-06T00:09:46Z
+yanked = false
