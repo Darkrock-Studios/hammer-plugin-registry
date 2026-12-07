@@ -22,3 +22,11 @@ sha256 = "a1c22f4afb9204a423846f156862990c66e3b82e23aec467e2c56a063a95c442"
 size = 159897
 published = 2026-11-12T20:56:26Z
 yanked = false
+
+[[releases]]
+version = "1.0.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/character-interview-v1.0.0/character-interview.hammerplugin"
+sha256 = "2526de062816bc63ddd7742e556cdca53275f262083b4213d820addcaec8bfc2"
+size = 162280
+published = 2026-12-05T23:33:36Z
+yanked = false
