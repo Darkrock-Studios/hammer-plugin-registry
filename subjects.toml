@@ -21,6 +21,11 @@ name = "Characters"
 drawer = "action"
 call = "230"
 
+[utilities]
+name = "Utilities"
+drawer = "action"
+call = "290"
+
 [grammar]
 name = "Grammar"
 drawer = "diagnostic"

@@ -1,0 +1,24 @@
+[plugin]
+id = "encyclopedia-import"
+official = true
+license = "MIT"
+language = "Kotlin"
+subject = "utilities"
+homepage = "https://github.com/Darkrock-Studios/hammer-plugins/tree/main/encyclopedia-import"
+issues = "https://github.com/Darkrock-Studios/hammer-plugins/issues"
+maintainers = ["Wavesonics"]
+
+[source]
+github = "Darkrock-Studios/hammer-plugins"
+repo_id = 1404820522
+asset = "encyclopedia-import.hammerplugin"
+tag_prefix = "encyclopedia-import-v"
+auto_update = true
+
+[[releases]]
+version = "1.0.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/encyclopedia-import-v1.0.0/encyclopedia-import.hammerplugin"
+sha256 = "f00a9e611bdbd7c6cb69a471bf4ec9dfc83993c1ba6eeb20dc4fcbcbaf53ee24"
+size = 113709
+published = 2026-12-10T08:52:36Z
+yanked = false
