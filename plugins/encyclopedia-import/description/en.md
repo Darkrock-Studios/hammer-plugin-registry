@@ -1,0 +1,3 @@
+Copies encyclopedia entries from another of your projects into this one, such as from a first book into its sequel, each with its text, tags, aliases, and images. Run it from Project Home, pick the project to copy from, and optionally one type of entry and a tag.
+
+Before copying, it lists what it will copy and what it will skip: entries with the same name and type as one already here are left alone, so running it again later copies only what is missing. Scene references and timeline places belong to the old book and are not copied. A large encyclopedia is copied a part at a time, and at the end it reports how many entries and images it copied, and anything that did not copy in full.
