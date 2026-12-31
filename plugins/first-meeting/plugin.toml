@@ -30,3 +30,11 @@ sha256 = "ff9fc641cde5d473d68351cc1e8350c38036345b35d3fd96cc81d02100f4cb1b"
 size = 107819
 published = 2026-12-05T23:33:31Z
 yanked = false
+
+[[releases]]
+version = "1.0.1"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/first-meeting-v1.0.1/first-meeting.hammerplugin"
+sha256 = "1fcf25d28fd7a2c1821ab96728f6acdb66c304b6b43156e023b5f7bafe6a2bdd"
+size = 108298
+published = 2026-12-31T05:54:57Z
+yanked = false
