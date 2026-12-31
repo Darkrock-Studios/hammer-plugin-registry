@@ -30,3 +30,11 @@ sha256 = "fbd86d194e0df8bb8924ce69575238c1e46c4ce4275af28d4b428ebb06909334"
 size = 812561
 published = 2026-12-05T23:34:08Z
 yanked = false
+
+[[releases]]
+version = "1.0.1"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/reading-level-v1.0.1/reading-level.hammerplugin"
+sha256 = "2277eb95c913384de8345d1078ac260c087482e0d7ae3d096bbc3aab359bf628"
+size = 812943
+published = 2026-12-31T05:54:45Z
+yanked = false
