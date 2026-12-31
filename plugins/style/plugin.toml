@@ -30,3 +30,11 @@ sha256 = "70a1564f0142cb1a2262ff237ac84068ff27985012aae1d68f3aeab42ab388c7"
 size = 74059
 published = 2026-12-05T23:33:54Z
 yanked = false
+
+[[releases]]
+version = "1.0.1"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/style-v1.0.1/style.hammerplugin"
+sha256 = "f4c641c3ea84e44adb75ac5ffb0b3b1d9878c5bacf08eb71c85fd560b8e0fd90"
+size = 74467
+published = 2026-12-31T05:54:10Z
+yanked = false
