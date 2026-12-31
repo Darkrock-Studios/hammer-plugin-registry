@@ -30,3 +30,11 @@ sha256 = "49670545d6d6e2cf54655f801318f33e6f791e884a4de071dc84945f77434c3f"
 size = 1893964
 published = 2026-12-05T23:33:27Z
 yanked = false
+
+[[releases]]
+version = "1.0.1"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/name-checker-v1.0.1/name-checker.hammerplugin"
+sha256 = "d0f1d20ae28768d81ca90d5cacc9f6016bfb800b76319f60747d7a3c3d7363b7"
+size = 1892726
+published = 2026-12-31T05:54:27Z
+yanked = false
