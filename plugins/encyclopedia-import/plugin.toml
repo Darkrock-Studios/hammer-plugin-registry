@@ -22,3 +22,11 @@ sha256 = "f00a9e611bdbd7c6cb69a471bf4ec9dfc83993c1ba6eeb20dc4fcbcbaf53ee24"
 size = 113709
 published = 2026-12-10T08:52:36Z
 yanked = false
+
+[[releases]]
+version = "1.1.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/encyclopedia-import-v1.1.0/encyclopedia-import.hammerplugin"
+sha256 = "7b1a507779352ba29cb76839540ed2ff0719f5658f67ae8e85dd20dc3271a02b"
+size = 117603
+published = 2026-12-31T05:54:39Z
+yanked = false
