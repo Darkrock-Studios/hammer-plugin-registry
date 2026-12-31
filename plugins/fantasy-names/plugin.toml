@@ -30,3 +30,11 @@ sha256 = "5648d5811eaabdf78582a5b1b2febce6ac6c889832bd79f3c4cecd2ec7782a0c"
 size = 212364
 published = 2026-12-05T23:33:38Z
 yanked = false
+
+[[releases]]
+version = "1.1.0"
+url = "https://github.com/Darkrock-Studios/hammer-plugins/releases/download/fantasy-names-v1.1.0/fantasy-names.hammerplugin"
+sha256 = "ca05ed225831c53407d85aee83d15b1f87f3529d62417c01b909973fcfd9ca6a"
+size = 213858
+published = 2026-12-31T05:54:38Z
+yanked = false
